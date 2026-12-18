@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Walk to War uses health data | in vivo games</title>
+<meta name="description" content="Exactly which health data Walk to War reads from Samsung Health or Health Connect, what the game does with it, and where it goes.">
+<meta name="theme-color" content="#0D1610">
+<link rel="canonical" href="https://invivogames.github.io/walk-to-war/health-data/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="in vivo games">
+<meta property="og:title" content="How Walk to War uses health data | in vivo games">
+<meta property="og:description" content="Exactly which health data Walk to War reads from Samsung Health or Health Connect, what the game does with it, and where it goes.">
+<meta property="og:url" content="https://invivogames.github.io/walk-to-war/health-data/">
+<meta property="og:image" content="https://invivogames.github.io/assets/img/walk-to-war-icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar">
+<a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>in vivo games</a>
+<nav aria-label="Main"><ul>
+<li><a href="/">Home</a></li>
+<li><a href="/walk-to-war/" aria-current="page">Walk to War</a></li>
+<li><a href="/encircle/">Encircle</a></li>
+<li><a href="/support/">Support</a></li>
+<li><a href="/press/">Press</a></li>
+</ul></nav>
+</div>
+<div class="faction-strip" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="wrap" style="padding-top:44px">
+<p class="eyebrow">Walk to War: Forest Tactics</p>
+<h1>How Walk to War uses health data</h1>
+<p class="lead" style="max-width:46rem">Walk to War is a strategy game that runs on your daily activity. This page explains what it reads, why, and where that data goes.</p>
+<div class="grid cols-3" style="margin-top:24px">
+<div class="card"><h3>Read only</h3><p>The game reads your data. It never writes to Samsung Health or Health Connect.</p></div>
+<div class="card"><h3>On your phone</h3><p>Your activity is turned into game resources on your device. The developer never receives it.</p></div>
+<div class="card"><h3>Nothing extra</h3><p>No accounts, no ads and no analytics.</p></div>
+</div>
+</section>
+
+<section class="wrap">
+<h2>What the game reads</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Data</th><th scope="col">What the game does with it</th></tr></thead>
+<tbody>
+<tr><td>Steps</td><td>Converted into troops, one for every 1,000 steps. Walking pace also counts toward active minutes.</td></tr>
+<tr><td>Exercise sessions</td><td>Give a daily bonus and count toward active minutes, which become in-game research.</td></tr>
+<tr><td>Distance</td><td>A longer day than your recent median earns your army extra moves.</td></tr>
+<tr><td>Total calories burned</td><td>Sets how well supplied your army is.</td></tr>
+</tbody></table></div>
+<p class="muted" style="margin-top:12px">The game asks for no other health data. Samsung Health access uses Samsung's Health Data SDK. Health Connect is also supported.</p>
+</section>
+
+<section class="wrap">
+<h2>Where your data goes</h2>
+<img src="/assets/img/data-flow.png" alt="Data flow diagram. Samsung Health sends steps, exercise, distance and calories read-only to the Walk to War phone app. Health Connect is a fallback source. The phone app sends a daily summary to the user's paired watch. Nothing is sent to the developer." width="1134" height="776" class="diagram" loading="lazy">
+<ul class="ticks" style="margin-top:20px">
+<li>The game reads your activity when you open it, to show today's progress and to settle each finished day.</li>
+<li>It turns that activity into troops, research, moves and supply. The game save stays on your phone.</li>
+<li>It does not read your health data in the background.</li>
+<li>If you use the Wear OS companion app, today's game numbers are sent to your own paired watch through Google's Wear OS services.</li>
+<li>No health data is sent to the developer or to any other server.</li>
+</ul>
+</section>
+
+<section class="wrap">
+<h2>Your controls</h2>
+<ul class="ticks">
+<li>Allow or remove access at any time in Samsung Health or Health Connect settings.</li>
+<li>Uninstalling the game removes its save file from your phone.</li>
+<li>Without access the game still opens, but your activity will not earn resources.</li>
+</ul>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Good to know</h2>
+<p>Walk to War is a game, not a medical or fitness coaching app. It makes no health claims and should not be used to diagnose, treat or monitor any condition.</p>
+<p class="actions" style="margin-top:0"><a class="btn btn-ghost" href="https://invivogames.github.io/wfc-privacy/">Read the privacy policy</a><a class="btn btn-ghost" href="/support/">Ask a question</a></p>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap foot-grid">
+<div>
+<p class="foot-brand">in vivo games</p>
+<p class="muted">Independent games for Android phones and Wear OS watches.</p>
+</div>
+<div>
+<p class="foot-title">Games</p>
+<ul>
+<li><a href="/walk-to-war/">Walk to War: Forest Tactics</a></li>
+<li><a href="/encircle/">Encircle</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-title">Information</p>
+<ul>
+<li><a href="/walk-to-war/health-data/">How Walk to War uses health data</a></li>
+<li><a href="https://invivogames.github.io/wfc-privacy/">Privacy policy</a></li>
+<li><a href="/support/">Support</a></li>
+<li><a href="/press/">Press kit and credits</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-title">Contact</p>
+<ul>
+<li><a href="mailto:invivogames.labs@gmail.com">invivogames.labs@gmail.com</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap legal">
+<p>&copy; 2026 in vivo games. Android, Google Play and Wear OS are trademarks of Google LLC. Samsung, Samsung Health and Galaxy Watch are trademarks of Samsung Electronics Co., Ltd. All other names belong to their owners.</p>
+</div>
+</footer>
+</body>
+</html>
